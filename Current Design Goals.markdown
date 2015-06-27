@@ -171,8 +171,8 @@ Please see this [minimal sample mod.ini][mod.ini]
 or this [full example mod.ini][fullmod].  The full
 example uses every single possible setting.
 
-[mod.ini]: http://wiki.wxlauncher.googlecode.com/hg/minimal.mod.ini
-[fullmod]: http://wiki.wxlauncher.googlecode.com/hg/sample.mod.ini
+[mod.ini]: minimal.mod.ini
+[fullmod]: sample.mod.ini
 
 # Profiles
 
