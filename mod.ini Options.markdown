@@ -170,7 +170,7 @@ simple forum, forum section, or thread.
 
 A link to the forum/forum section for support of your mod.
 
-## `[resolution]` ==
+## `[resolution]`
 ```
 [resolution]
 minhorizontalres = 1024
@@ -186,7 +186,7 @@ mod doesn't have low-res interface art.
 
 **Caution:** Be extra-careful with typos when using
 this section. If you accidentally specify a
-super-high resolution (say, 1024x7680), then
+super-high resolution (say, 1024x768**0**), then
 players will be unable to play your mod.
 
 ### `minhorizontalres`
