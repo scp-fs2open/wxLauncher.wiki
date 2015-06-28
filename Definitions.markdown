@@ -27,7 +27,7 @@ Used to identify mods internally and used in the
 A Total Conversion.  This implies that all of the
 content shipped by the TC is original and does not
 contain any content from the original
-[FreeSpace 2](Freespace2) game content.  A TC can
+[FreeSpace 2](Freespace 2) game content.  A TC can
 stand alone
 and should stand alone from the normal FreeSpace
 2 install location and does not require the player
