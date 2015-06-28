@@ -11,7 +11,8 @@ adding a new and original story, new ship models,
 new characters and settings, providing a totally
 different game experience for the player
 
-Check the [MOD database] on the Freespace Wiki
+Check the [MOD database][moddb]
+on the Freespace Wiki
 for various mods (campaigns, effects, etc).
 
 [moddb]: http://www.hard-light.net/wiki/index.php/Mod_Database
