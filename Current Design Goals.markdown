@@ -5,10 +5,7 @@ goals as time progresses so that it reflects the
 design goals of the project for the currently
 being developed release.
 
-See the [InitialDesign original design document].
-
-The topics in alphabetical order:
-<wiki:toc />
+See the [original design document](Initial Design).
 
 # Install location
 
